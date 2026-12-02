@@ -1,0 +1,15 @@
+.simple-footer {
+    padding: 60px 0;
+    background-color: #0A0F1C; /* Slightly darker than the CTA for depth */
+    border-top: 1px solid rgba(255, 255, 255, 0.05); /* Very faint divider */
+    text-align: center;
+}
+
+.footer-container p {
+    font-family: 'JetBrains Mono', monospace; /* Keeping the technical theme */
+    font-size: 12px;
+    color: #475569; /* Muted slate gray */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0;
+}

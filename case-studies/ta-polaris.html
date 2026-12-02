@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study: Polaris | Cornerstone Smith</title>
+    <meta name="description" content="How Cornerstone Smith rebuilt a Tundra Angels spreadsheet-based deal-flow proof of concept into a real, automated AI-powered tracking system.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel='stylesheet' href='../css/global.css'>
+    <link rel='stylesheet' href='../css/header.css'>
+    <link rel='stylesheet' href='../css/hero.css'>
+    <link rel='stylesheet' href='../css/pain-points.css'>
+    <link rel='stylesheet' href='../css/scope.css'>
+    <link rel='stylesheet' href='../css/authority.css'>
+    <link rel='stylesheet' href='../css/footer.css'>
+    <link rel='stylesheet' href='../css/responsive.css'>
+    <link rel='stylesheet' href='../css/case-study.css'>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { theme: { extend: { colors: { brand: '#40387A', accent: '#A095EE' } } } }
+    </script>
+</head>
+<body>
+
+    <header class="floating-header is-visible" id="mainHeader" style="position:relative;">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="../index.html"><img src="../assets/CS-Smith-Logo-White.png" alt="Cornerstone Smith Logo" class="brand-logo-header"></a>
+            </div>
+            <div class="header-actions">
+                <a href="mailto:ben@cornerstonesmith.co?subject=Project%20Inquiry" class="btn-header-cta">Email Me</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero-forge" style="min-height:auto; padding-top:100px; padding-bottom:90px;">
+        <div class="forge-overlay"></div>
+        <div class="hero-container">
+            <a href="../index.html" class="cs-back-link"><i class="fas fa-arrow-left"></i> Back to Cornerstone Smith</a>
+            <span class="eyebrow" style="color: var(--accent); text-align:center; display:block;">Case Study — AI Deal-Flow System</span>
+            <h1 style="font-size:2.6em;">From a <span class="text-accent">Spreadsheet</span> to a Real System.</h1>
+            <p class="hero-sub">
+                Tundra Angels had a working proof of concept: a Make.com pipeline reading emails into a Google Sheet. It worked — until it needed to scale.
+            </p>
+        </div>
+    </section>
+
+    <!-- ============ THE CHALLENGE ============ -->
+    <section class="pain-forge">
+        <div class="container">
+            <header class="pain-header">
+                <span class="eyebrow">The Challenge</span>
+                <h2 class="section-head">Spreadsheets Don't <span class="text-accent-alt">Scale.</span></h2>
+                <p class="intro-text">
+                    A spreadsheet is a fine place to prove an idea works. It's a dangerous place to keep running it once it matters.
+                </p>
+            </header>
+
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <i class="fa-solid fa-clone icon-wrapper"></i>
+                    <h3 class="card-title">No Deduplication</h3>
+                    <p class="card-description">The same company or signal could get logged more than once, with no way to catch it.</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fa-solid fa-triangle-exclamation icon-wrapper"></i>
+                    <h3 class="card-title">No Safe Way to Edit</h3>
+                    <p class="card-description">A spreadsheet has no real data integrity. One wrong edit and the history behind it is gone.</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fa-solid fa-clock-rotate-left icon-wrapper"></i>
+                    <h3 class="card-title">Stale Data Risk</h3>
+                    <p class="card-description">Nothing stopped older information from silently overwriting something more current.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ WHAT I DID ============ -->
+    <section class="scope-section">
+        <div class="container">
+            <header class="scope-header">
+                <span class="eyebrow" style="color: var(--accent);">What I Did</span>
+                <h2 class="section-head">Built For <span class="text-spark">Production, Not a Demo.</span></h2>
+            </header>
+
+            <div class="inclusions-wrapper">
+                <div class="inclusion-grid">
+                    <div class="inclusion-item">
+                        <h4>1. Built a Real Database</h4>
+                        <p>Replaced the spreadsheet with an actual database built for the job, not a workaround stretched past its limits.</p>
+                    </div>
+                    <div class="inclusion-item">
+                        <h4>2. Tested Multiple AI Models</h4>
+                        <p>Evaluated several models before choosing the one accurate enough to trust running unattended in production.</p>
+                    </div>
+                    <div class="inclusion-item">
+                        <h4>3. Built Freshness Logic</h4>
+                        <p>Wrote the rules so older data can never silently overwrite something more current, automatically.</p>
+                    </div>
+                    <div class="inclusion-item">
+                        <h4>4. Automated the Pipeline</h4>
+                        <p>Google Apps Script and Make.com now handle the reading, parsing, and logging — no manual entry required.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ RESULTS ============ -->
+    <section class="cs-results-section">
+        <div class="stat-strip">
+            <div class="stat-item">
+                <span class="stat-number">328+</span>
+                <span class="stat-label">Companies Tracked Automatically</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">2,300+</span>
+                <span class="stat-label">Signals Logged and Growing</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">10 Min</span>
+                <span class="stat-label">Fully Automated Refresh Cycle</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CLOSING ============ -->
+    <section class="hero-forge" style="min-height:auto; padding:90px 0;">
+        <div class="forge-overlay"></div>
+        <div class="hero-container">
+            <h2 style="font-size:2.2em;">Got a <span class="text-accent">Spreadsheet</span> That's Outgrown Itself?</h2>
+            <div class="cta-row" style="margin-top:30px;">
+                <a href="mailto:ben@cornerstonesmith.co?subject=Automation%20Inquiry" class="btn btn-primary">Email Me</a>
+            </div>
+        </div>
+    </section>
+
+    <p class="cs-note">Reconstructed from project notes — the original case-study page is no longer live.</p>
+
+    <footer class="simple-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Cornerstone Smith. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

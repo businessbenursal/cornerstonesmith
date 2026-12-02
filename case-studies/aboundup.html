@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study: AboundUp | Cornerstone Smith</title>
+    <meta name="description" content="How Cornerstone Smith closed the gap between a beautiful Figma mockup and a working, responsive Cornerstone site for AboundUp.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel='stylesheet' href='../css/global.css'>
+    <link rel='stylesheet' href='../css/header.css'>
+    <link rel='stylesheet' href='../css/hero.css'>
+    <link rel='stylesheet' href='../css/pain-points.css'>
+    <link rel='stylesheet' href='../css/scope.css'>
+    <link rel='stylesheet' href='../css/authority.css'>
+    <link rel='stylesheet' href='../css/footer.css'>
+    <link rel='stylesheet' href='../css/responsive.css'>
+    <link rel='stylesheet' href='../css/case-study.css'>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { theme: { extend: { colors: { brand: '#40387A', accent: '#A095EE' } } } }
+    </script>
+</head>
+<body>
+
+    <header class="floating-header is-visible" id="mainHeader" style="position:relative;">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="../index.html"><img src="../assets/CS-Smith-Logo-White.png" alt="Cornerstone Smith Logo" class="brand-logo-header"></a>
+            </div>
+            <div class="header-actions">
+                <a href="mailto:ben@cornerstonesmith.co?subject=Project%20Inquiry" class="btn-header-cta">Email Me</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero-forge" style="min-height:auto; padding-top:100px; padding-bottom:90px;">
+        <div class="forge-overlay"></div>
+        <div class="hero-container">
+            <a href="../index.html" class="cs-back-link"><i class="fas fa-arrow-left"></i> Back to Cornerstone Smith</a>
+            <span class="eyebrow" style="color: var(--accent); text-align:center; display:block;">Case Study — Figma to Cornerstone</span>
+            <h1 style="font-size:2.6em;">Closing the Gap Between a <span class="text-accent">Beautiful Mockup</span> and a Working Site.</h1>
+            <p class="hero-sub">
+                AboundUp came to me with high-fidelity Figma mockups from a design agency. My job wasn't to draw the picture — it was to make sure nothing got lost between what was designed and what actually shipped.
+            </p>
+        </div>
+    </section>
+
+    <!-- ============ THE CHALLENGE ============ -->
+    <section class="pain-forge">
+        <div class="container">
+            <header class="pain-header">
+                <span class="eyebrow">The Challenge</span>
+                <h2 class="section-head">Mockups Don't <span class="text-accent-alt">Survive Contact With Reality.</span></h2>
+                <p class="intro-text">
+                    A static comp can look flawless in Figma and still fall apart the moment it becomes a real, responsive, populated website.
+                </p>
+            </header>
+
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <i class="fa-solid fa-mobile-screen icon-wrapper"></i>
+                    <h3 class="card-title">Mobile-Only Gaps</h3>
+                    <p class="card-description">Desktop mockups looked perfect. Mobile and tablet were an afterthought, if they existed at all.</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fa-solid fa-grip icon-wrapper"></i>
+                    <h3 class="card-title">The Symmetry Trap</h3>
+                    <p class="card-description">A logo grid that looked evenly spaced in Figma broke the moment real logos of different proportions were dropped in.</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fa-solid fa-ruler-combined icon-wrapper"></i>
+                    <h3 class="card-title">Spacing That Breaks</h3>
+                    <p class="card-description">Comps that hold together at one exact viewport width start cracking the moment real content and real breakpoints get involved.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ WHAT I DID ============ -->
+    <section class="scope-section">
+        <div class="container">
+            <header class="scope-header">
+                <span class="eyebrow" style="color: var(--accent);">What I Did</span>
+                <h2 class="section-head">Closing the <span class="text-spark">Handoff Gap.</span></h2>
+            </header>
+
+            <div class="inclusions-wrapper">
+                <div class="inclusion-grid">
+                    <div class="inclusion-item">
+                        <h4>1. 1:1 Native Implementation</h4>
+                        <p>Built the site natively in Cornerstone — not just visually close to the mockup, but structurally sound underneath it.</p>
+                    </div>
+                    <div class="inclusion-item">
+                        <h4>2. Solved the Symmetry Trap</h4>
+                        <p>Re-engineered the logo grid layout so it holds up regardless of each individual logo's actual proportions.</p>
+                    </div>
+                    <div class="inclusion-item">
+                        <h4>3. Full Responsive Coverage</h4>
+                        <p>Designed and built the mobile and tablet experience myself, wherever the original mockups didn't cover it.</p>
+                    </div>
+                    <div class="inclusion-item">
+                        <h4>4. Zero Technical Debt</h4>
+                        <p>Delivered clean, native Cornerstone builds that another developer could pick up without untangling anything first.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ RESULTS ============ -->
+    <section class="cs-results-section">
+        <div class="stat-strip">
+            <div class="stat-item">
+                <span class="stat-number">95%+</span>
+                <span class="stat-label">Production-Ready on First Delivery</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">1–2 Days</span>
+                <span class="stat-label">Design Approval to Staging</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">Zero</span>
+                <span class="stat-label">Technical Debt Left Behind</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ QUOTE ============ -->
+    <section class="cs-quote-section">
+        <div class="container">
+            <div class="matters-box">
+                <p>"Ben has been a key part of our team for over four years. As our Lead Development Manager, he's helped us take on everything from $250K+ complex dev projects to internal platform builds."</p>
+                <h4 style="margin-top:20px; font-style:normal;">Austin Abell, Owner, AboundUp</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CLOSING ============ -->
+    <section class="hero-forge" style="min-height:auto; padding:90px 0;">
+        <div class="forge-overlay"></div>
+        <div class="hero-container">
+            <h2 style="font-size:2.2em;">Have a Figma Mockup That <span class="text-accent">Needs to Survive</span> Contact With Reality?</h2>
+            <div class="cta-row" style="margin-top:30px;">
+                <a href="mailto:ben@cornerstonesmith.co?subject=Figma%20to%20Cornerstone%20Inquiry" class="btn btn-primary">Email Me</a>
+            </div>
+        </div>
+    </section>
+
+    <p class="cs-note">Reconstructed from project notes — the original case-study page is no longer live.</p>
+
+    <footer class="simple-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Cornerstone Smith. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
